@@ -10,7 +10,6 @@
 
 # ✈️ Aviation...
 
-### Aviation Data Engineering | Python · SQL · PySpark · Azure
 
 Building reliable data systems for aviation analytics — with a long-term focus on AI-ready data platforms.
 
