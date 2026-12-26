@@ -24,4 +24,4 @@ After working with aviation operational data, I've recently moved into the **fin
 
 #### Let's Connect
 Always happy to talk about data engineering architecture, pipeline design tradeoffs, and solving real-world data problems.
-- **LinkedIn:** [Add your updated LinkedIn URL here]
+- **LinkedIn:**(https://www.linkedin.com/in/shiva-kumar-b7b786222/)
